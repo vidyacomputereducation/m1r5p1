@@ -1,0 +1,1445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidya Computer Education | M1-R5.1 Special Edition Mock Test</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    /* Print styles */
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #fff !important;
+      }
+      #result-screen {
+        padding: 0 !important;
+        max-width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- ==================== TOP HEADER BAR ==================== -->
+  <header class="bg-gradient-to-r from-slate-900 via-indigo-950 to-indigo-900 text-white shadow-lg sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Branding -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white/10 border border-white/25 backdrop-blur flex items-center justify-center font-extrabold text-lg tracking-tight text-amber-300">
+          VC
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-bold leading-tight tracking-tight">Vidya Computer Education</h1>
+          <p class="text-[11px] sm:text-xs text-indigo-200 leading-snug">
+            NIELIT O-Level | M1-R5.1: IT Tools &amp; Network Basics 
+          </p>
+        </div>
+      </div>
+
+      <!-- Exam Active Controls -->
+      <div id="header-exam-controls" class="hidden flex items-center gap-2 sm:gap-2.5 flex-wrap">
+        <!-- Mode Badge / Toggle -->
+        <button id="mode-toggle-btn" type="button" title="Click to toggle Exam/Practice Mode" class="text-xs font-semibold px-3 py-1.5 rounded-xl border border-white/20 bg-indigo-700 hover:bg-indigo-600 transition cursor-pointer">
+          Exam Mode
+        </button>
+
+        <!-- Student Pill -->
+        <div class="hidden md:flex items-center gap-1.5 bg-white/10 border border-white/20 rounded-xl px-3 py-1.5 text-xs">
+          <span class="text-indigo-200">Student:</span>
+          <span id="header-student-name" class="font-semibold max-w-[130px] truncate">Guest</span>
+        </div>
+
+        <!-- Timer -->
+        <div id="timer-box" class="bg-slate-950/70 border border-white/20 rounded-xl px-3 py-1.5 flex items-center gap-1.5 font-mono text-sm font-bold tracking-wider">
+          <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+          </svg>
+          <span id="timer-display">90:00</span>
+        </div>
+
+        <!-- Top Submit Button -->
+        <button id="header-submit-btn" type="button" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs px-3 py-2 rounded-xl shadow transition cursor-pointer">
+          Submit Test
+        </button>
+
+        <!-- Mobile Palette Drawer Button -->
+        <button id="mobile-palette-btn" type="button" class="lg:hidden bg-white text-indigo-950 hover:bg-indigo-50 font-bold text-xs px-3 py-2 rounded-xl shadow transition cursor-pointer">
+          Palette
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== START / REGISTRATION SCREEN ==================== -->
+  <main id="start-screen" class="flex-1 flex items-center justify-center p-4 sm:p-6">
+    <div class="max-w-4xl w-full bg-white rounded-3xl shadow-xl border border-slate-200 overflow-hidden">
+      <!-- Banner -->
+      <div class="bg-gradient-to-br from-indigo-900 via-indigo-800 to-blue-800 p-6 sm:p-8 text-white">
+        <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur px-3 py-1 rounded-full text-xs font-semibold mb-4 border border-white/20">
+          <span class="w-2 h-2 rounded-full bg-amber-300"></span>
+          <span>Special Pattern Edition</span>
+          <span>•</span>
+          <span>M1-R5.1</span>
+        </div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">NIELIT O-Level M1-R5.1 Mock Test</h2>
+        <p class="text-indigo-100 text-sm sm:text-base max-w-2xl">
+          Designed for <strong>Vidya Computer Education</strong> students. Practice the complete 100-mark exam
+        </p>
+      </div>
+
+      <!-- Content -->
+      <div class="p-6 sm:p-8 space-y-6">
+        <!-- Breakdown Overview Badges -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 text-center">
+          
+          
+            
+          </div>
+          
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3">
+            <div class="text-xl font-extrabold text-slate-800">100</div>
+            <div class="text-[11px] font-semibold text-slate-600">Total Marks</div>
+          </div>
+          <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3">
+            <div class="text-xl font-extrabold text-amber-700">90 Min</div>
+            <div class="text-[11px] font-semibold text-amber-700">Duration</div>
+          </div>
+          <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3">
+            <div class="text-xl font-extrabold text-emerald-700">No Neg.</div>
+            <div class="text-[11px] font-semibold text-emerald-700">Negative Mark</div>
+          </div>
+        </div>
+
+        <!-- Registration Fields -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="student-name-input" class="block text-sm font-semibold text-slate-700 mb-1.5">
+              Student Full Name <span class="text-rose-500">*</span>
+            </label>
+            <input id="student-name-input" type="text" placeholder="e.g., Priya Verma" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 text-sm transition" />
+            <p id="name-error" class="hidden text-xs text-rose-600 mt-1 font-medium">Please enter your full name to start the test.</p>
+          </div>
+          <div>
+            <label for="student-roll-input" class="block text-sm font-semibold text-slate-700 mb-1.5">
+              Roll Number / Batch <span class="text-slate-400 font-normal">(Optional)</span>
+            </label>
+            <input id="student-roll-input" type="text" placeholder="e.g., VCE-2026-042" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 text-sm transition" />
+          </div>
+        </div>
+
+        <!-- Mode Selector -->
+        <div>
+          <span class="block text-sm font-semibold text-slate-700 mb-2">Choose Mode</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label id="card-mode-exam" class="flex items-start gap-3 p-4 rounded-2xl border-2 border-indigo-700 bg-indigo-50/70 cursor-pointer transition">
+              <input type="radio" name="start-mode" value="exam" checked class="mt-1 accent-indigo-700" />
+              <div>
+                <div class="text-sm font-bold text-indigo-950">Exam Mode</div>
+                <p class="text-xs text-slate-600 mt-0.5">Strict 90-minute simulation. Answers and explanations are revealed only after you submit.</p>
+              </div>
+            </label>
+            <label id="card-mode-practice" class="flex items-start gap-3 p-4 rounded-2xl border-2 border-slate-200 hover:border-indigo-300 bg-white cursor-pointer transition">
+              <input type="radio" name="start-mode" value="practice" class="mt-1 accent-indigo-700" />
+              <div>
+                <div class="text-sm font-bold text-slate-800">Practice Mode</div>
+                <p class="text-xs text-slate-600 mt-0.5">Instant feedback and explanation shown immediately after you select an option.</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Start Action -->
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t border-slate-200">
+          <p class="text-xs text-slate-500">Passing threshold is <strong>50% (50/100)</strong>. Auto-submits when the timer reaches 00:00.</p>
+          <button id="start-test-btn" type="button" class="w-full sm:w-auto bg-indigo-800 hover:bg-indigo-900 active:scale-[0.98] text-white font-bold px-8 py-3.5 rounded-2xl shadow-lg shadow-indigo-200 transition flex items-center justify-center gap-2 cursor-pointer">
+            <span>Start Test</span>
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== MAIN EXAM WORKSPACE ==================== -->
+  <main id="exam-screen" class="hidden flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-4 sm:py-6">
+    <div class="flex flex-col lg:flex-row gap-5 items-start">
+
+      <!-- LEFT: QUESTION CARD -->
+      <section class="w-full lg:flex-1 bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+        <!-- Question Header -->
+        <div class="bg-slate-50 border-b border-slate-200 px-5 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="bg-indigo-900 text-white text-xs sm:text-sm font-bold px-3 py-1 rounded-xl">
+              Q.<span id="q-number">1</span> / 100
+            </span>
+            <span id="q-type-badge" class="text-[11px] sm:text-xs font-bold px-2.5 py-1 rounded-lg border">
+              Standard MCQ
+            </span>
+            <span id="q-topic" class="bg-white text-slate-700 border border-slate-300 text-[11px] sm:text-xs font-semibold px-2.5 py-1 rounded-lg">
+              Topic
+            </span>
+          </div>
+          <div class="text-xs font-semibold flex items-center gap-2">
+            <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 px-2 py-0.5 rounded-md">+1 Mark</span>
+            <span id="q-status-pill" class="px-2 py-0.5 rounded-md bg-slate-200 text-slate-700">Not Answered</span>
+          </div>
+        </div>
+
+        <!-- Question Body -->
+        <div class="p-5 sm:p-7 flex-1">
+          <h2 id="q-text" class="text-base sm:text-lg font-semibold text-slate-900 leading-relaxed mb-5">
+            Question text...
+          </h2>
+
+          <!-- Dynamic Special Content (Matching Table OR Statement Boxes) -->
+          <div id="q-special-content" class="hidden mb-6"></div>
+
+          <!-- Options Container -->
+          <div id="options-container" class="space-y-3"></div>
+
+          <!-- Practice Mode Feedback -->
+          <div id="practice-feedback" class="hidden mt-6 p-4 rounded-2xl border text-sm">
+            <div id="practice-feedback-title" class="font-bold mb-1"></div>
+            <p id="practice-feedback-exp" class="text-slate-700 leading-relaxed"></p>
+          </div>
+        </div>
+
+        <!-- Footer Action Buttons -->
+        <div class="bg-slate-50 border-t border-slate-200 px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-2.5">
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="prev-btn" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 font-semibold text-xs sm:text-sm transition disabled:opacity-40 cursor-pointer">
+              ← Previous
+            </button>
+            <button id="clear-btn" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-rose-50 hover:text-rose-700 hover:border-rose-300 text-slate-600 font-semibold text-xs sm:text-sm transition cursor-pointer">
+              Clear Response
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="mark-next-btn" type="button" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-semibold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+              Mark for Review &amp; Next
+            </button>
+            <button id="save-next-btn" type="button" class="px-5 py-2.5 rounded-xl bg-indigo-800 hover:bg-indigo-900 text-white font-semibold text-xs sm:text-sm shadow-sm transition cursor-pointer">
+              Save &amp; Next →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT: QUESTION PALETTE (Desktop Sidebar + Mobile Drawer) -->
+      <aside id="palette-sidebar" class="hidden lg:flex flex-col w-full lg:w-80 xl:w-96 bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden shrink-0 lg:sticky lg:top-20">
+        <!-- Mobile Drawer Header -->
+        <div class="lg:hidden bg-indigo-950 text-white px-4 py-3 flex items-center justify-between">
+          <span class="font-bold text-sm">Question Palette (1–100)</span>
+          <button id="close-palette-btn" type="button" class="bg-white/15 hover:bg-white/25 px-2.5 py-1 rounded-lg text-xs font-semibold cursor-pointer">Close</button>
+        </div>
+
+        <!-- Section / Type Filter Tabs -->
+        <div class="p-3 border-b border-slate-200 bg-slate-50">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">Jump by Section</div>
+          <div class="grid grid-cols-2 gap-1.5" id="section-tabs">
+            <button data-section="all" class="sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-indigo-800 text-white cursor-pointer transition">All (100)</button>
+            <button data-section="mcq" class="sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer transition">Standard MCQ (1-70)</button>
+            <button data-section="matching" class="sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer transition">Matching (71-85)</button>
+            <button data-section="statement" class="sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer transition">Statement (86-100)</button>
+          </div>
+        </div>
+
+        <!-- Legend / Counters -->
+        <div class="p-3.5 border-b border-slate-200">
+          <div class="grid grid-cols-2 gap-1.5 text-[11px]">
+            <div class="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-lg px-2 py-1.5">
+              <span class="w-5 h-5 rounded bg-emerald-600 text-white font-bold flex items-center justify-center text-[10px]" id="count-answered">0</span>
+              <span class="text-slate-700 font-medium">Answered</span>
+            </div>
+            <div class="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-lg px-2 py-1.5">
+              <span class="w-5 h-5 rounded bg-rose-500 text-white font-bold flex items-center justify-center text-[10px]" id="count-not-answered">0</span>
+              <span class="text-slate-700 font-medium">Not Answered</span>
+            </div>
+            <div class="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-lg px-2 py-1.5">
+              <span class="w-5 h-5 rounded bg-amber-500 text-white font-bold flex items-center justify-center text-[10px]" id="count-marked">0</span>
+              <span class="text-slate-700 font-medium">Marked Review</span>
+            </div>
+            <div class="flex items-center gap-2 bg-slate-50 border border-slate-200 rounded-lg px-2 py-1.5">
+              <span class="w-5 h-5 rounded bg-slate-200 text-slate-700 font-bold flex items-center justify-center text-[10px]" id="count-not-visited">100</span>
+              <span class="text-slate-700 font-medium">Not Visited</span>
+            </div>
+          </div>
+          <div class="mt-2 flex items-center gap-2 text-[11px] text-slate-600 px-1">
+            <span class="relative w-4 h-4 rounded bg-indigo-600 inline-block">
+              <span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 border border-white"></span>
+            </span>
+            <span>Answered &amp; Marked (<span id="count-ans-marked" class="font-bold">0</span>)</span>
+          </div>
+        </div>
+
+        <!-- Question Grid -->
+        <div class="p-3.5 max-h-[340px] lg:max-h-[380px] overflow-y-auto">
+          <div id="palette-grid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-1.5"></div>
+        </div>
+
+        <!-- Bottom Submit -->
+        <div class="p-3.5 border-t border-slate-200 bg-slate-50">
+          <button id="submit-test-btn" type="button" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-2xl shadow transition cursor-pointer">
+            Submit Test
+          </button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Mobile Palette Backdrop -->
+  <div id="palette-backdrop" class="hidden fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-40 lg:hidden"></div>
+
+  <!-- ==================== SUBMIT CONFIRMATION MODAL ==================== -->
+  <div id="confirm-modal" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full shadow-2xl border border-slate-200 p-6 space-y-5">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center shrink-0">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"></path>
+          </svg>
+        </div>
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Confirm Test Submission</h3>
+          <p class="text-xs text-slate-500">Review your attempt status before finalizing your score.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-2 text-center">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-2.5">
+          <div id="modal-answered" class="text-lg font-extrabold text-emerald-700">0</div>
+          <div class="text-[11px] font-medium text-emerald-800">Answered</div>
+        </div>
+        <div class="bg-rose-50 border border-rose-200 rounded-xl p-2.5">
+          <div id="modal-unanswered" class="text-lg font-extrabold text-rose-700">0</div>
+          <div class="text-[11px] font-medium text-rose-800">Unattempted</div>
+        </div>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-2.5">
+          <div id="modal-marked" class="text-lg font-extrabold text-amber-700">0</div>
+          <div class="text-[11px] font-medium text-amber-800">Marked</div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-end gap-2.5 pt-2">
+        <button id="cancel-submit-btn" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-700 font-semibold text-sm cursor-pointer">
+          Cancel
+        </button>
+        <button id="confirm-submit-btn" type="button" class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow cursor-pointer">
+          Yes, Submit Now
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== RESULTS DASHBOARD SCREEN ==================== -->
+  <main id="result-screen" class="hidden flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6">
+    <!-- Main Score Card -->
+    <div class="bg-white rounded-3xl shadow-md border border-slate-200 overflow-hidden">
+      <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-indigo-900 p-6 sm:p-8 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-300 mb-1">Vidya Computer Education — Official Score Report</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold" id="result-student-name">Student Name</h2>
+          <p class="text-xs sm:text-sm text-indigo-200 mt-1">
+            M1-R5.1 Special Pattern Edition <span id="result-roll-display"></span>
+          </p>
+        </div>
+        <div class="text-left sm:text-right">
+          <div id="result-status-badge" class="inline-block px-5 py-1.5 rounded-full text-sm font-extrabold uppercase tracking-wider bg-emerald-500 text-white shadow">
+            PASS
+          </div>
+          <p class="text-xs text-indigo-200 mt-2">Passing Threshold: 50% (50/100)</p>
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-6">
+        <!-- KPI Row -->
+        <div class="grid grid-cols-2 md:grid-cols-6 gap-3">
+          <div class="bg-indigo-50 border border-indigo-200 rounded-2xl p-3.5 text-center">
+            <div class="text-2xl font-extrabold text-indigo-900"><span id="res-score">0</span><span class="text-sm text-indigo-500">/100</span></div>
+            <div class="text-[11px] font-semibold text-indigo-700 mt-0.5">Total Score</div>
+          </div>
+          <div class="bg-blue-50 border border-blue-200 rounded-2xl p-3.5 text-center">
+            <div class="text-2xl font-extrabold text-blue-800" id="res-percent">0%</div>
+            <div class="text-[11px] font-semibold text-blue-700 mt-0.5">Percentage</div>
+          </div>
+          <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 text-center">
+            <div class="text-2xl font-extrabold text-emerald-700" id="res-correct">0</div>
+            <div class="text-[11px] font-semibold text-emerald-700 mt-0.5">Correct</div>
+          </div>
+          <div class="bg-rose-50 border border-rose-200 rounded-2xl p-3.5 text-center">
+            <div class="text-2xl font-extrabold text-rose-700" id="res-wrong">0</div>
+            <div class="text-[11px] font-semibold text-rose-700 mt-0.5">Incorrect</div>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 text-center">
+            <div class="text-2xl font-extrabold text-slate-700" id="res-unattempted">0</div>
+            <div class="text-[11px] font-semibold text-slate-600 mt-0.5">Unattempted</div>
+          </div>
+          <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 text-center">
+            <div class="text-2xl font-extrabold text-amber-700" id="res-time">00:00</div>
+            <div class="text-[11px] font-semibold text-amber-700 mt-0.5">Time Taken</div>
+          </div>
+        </div>
+
+        <!-- Performance by Question Type -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <h3 class="text-sm font-bold text-slate-800 mb-4">Performance by Question Type</h3>
+          <div id="type-breakdown" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+        </div>
+
+        <!-- Performance by Topic/Chapter -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <h3 class="text-sm font-bold text-slate-800 mb-4">Performance by Chapter / Topic</h3>
+          <div id="topic-breakdown" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        </div>
+
+        <!-- Actions -->
+        <div class="no-print flex flex-wrap items-center justify-end gap-3 pt-2">
+          <button id="print-btn" type="button" class="px-5 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-100 text-slate-800 font-semibold text-sm transition cursor-pointer">
+            Print Report
+          </button>
+          <button id="retake-btn" type="button" class="px-6 py-2.5 rounded-xl bg-indigo-800 hover:bg-indigo-900 text-white font-bold text-sm shadow transition cursor-pointer">
+            Restart Test
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full 100-Question Answer Review -->
+    <div class="bg-white rounded-3xl shadow-sm border border-slate-200 overflow-hidden">
+      <div class="p-5 sm:p-6 border-b border-slate-200 flex flex-col md:flex-row md:items-center justify-between gap-3 bg-slate-50">
+        <div>
+          <h3 class="text-lg font-bold text-slate-900">Full 100-Question Answer Review</h3>
+          <p class="text-xs text-slate-500">Filter by result status or question type to revise effectively.</p>
+        </div>
+        <div class="no-print flex flex-wrap gap-1.5" id="review-filters">
+          <button data-filter="all" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-800 text-white cursor-pointer">All</button>
+          <button data-filter="correct" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer">Correct</button>
+          <button data-filter="incorrect" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer">Incorrect</button>
+          <button data-filter="unattempted" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer">Unattempted</button>
+          <button data-filter="matching" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-50 border border-teal-300 text-teal-800 hover:bg-teal-100 cursor-pointer">Matching Only</button>
+          <button data-filter="statement" class="filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-violet-50 border border-violet-300 text-violet-800 hover:bg-violet-100 cursor-pointer">Statement Only</button>
+        </div>
+      </div>
+
+      <div id="review-list" class="divide-y divide-slate-200 p-4 sm:p-6 space-y-5"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="no-print bg-white border-t border-slate-200 py-4 text-center text-xs text-slate-500 mt-auto">
+    &copy; <span id="footer-year">2026</span> <strong>Vidya Computer Education</strong> — NIELIT O-Level M1-R5.1 Special Pattern Portal.
+  </footer>
+
+  <!-- ==================== COMPLETE 100-QUESTION BANK & APP LOGIC ==================== -->
+  <script>
+    const QUESTIONS = [
+      // ==================== Q1–Q70: STANDARD MCQs ====================
+      // Ch 1: Introduction to Computer (1-8)
+      { id: 1, type: "mcq", topic: "Introduction to Computer", question: "Which component of the CPU performs all arithmetic and logical operations?", options: ["Control Unit (CU)", "Arithmetic Logic Unit (ALU)", "Registers", "Cache Memory"], answer: 1, explanation: "The ALU executes all mathematical calculations and logical comparisons inside the CPU." },
+      { id: 2, type: "mcq", topic: "Introduction to Computer", question: "Which of the following is a volatile primary memory?", options: ["ROM", "PROM", "RAM", "Flash Drive"], answer: 2, explanation: "RAM loses its stored contents when power is switched off, making it volatile." },
+      { id: 3, type: "mcq", topic: "Introduction to Computer", question: "1 Petabyte (PB) is equal to:", options: ["1024 GB", "1024 TB", "1024 MB", "1024 KB"], answer: 1, explanation: "In binary storage units, 1 PB = 1024 TB." },
+      { id: 4, type: "mcq", topic: "Introduction to Computer", question: "Which device is used in banks to read cheque numbers printed with magnetic ink?", options: ["OCR", "OMR", "MICR", "Barcode Reader"], answer: 2, explanation: "MICR (Magnetic Ink Character Recognition) reads magnetic-ink characters on bank cheques." },
+      { id: 5, type: "mcq", topic: "Introduction to Computer", question: "Which of the following is an example of system software?", options: ["LibreOffice Writer", "Adobe Photoshop", "Operating System", "Tally"], answer: 2, explanation: "Operating systems manage hardware and provide a platform for application software." },
+      { id: 6, type: "mcq", topic: "Introduction to Computer", question: "A group of 8 bits is known as a:", options: ["Nibble", "Byte", "Word", "Bit"], answer: 1, explanation: "8 bits form 1 Byte, while 4 bits form 1 Nibble." },
+      { id: 7, type: "mcq", topic: "Introduction to Computer", question: "Which printer uses a toner cartridge and laser beam to produce prints?", options: ["Dot Matrix", "Inkjet", "Laser Printer", "Thermal Printer"], answer: 2, explanation: "Laser printers fuse dry toner powder onto paper using heat and a laser drum." },
+      { id: 8, type: "mcq", topic: "Introduction to Computer", question: "BIOS is permanently stored in which type of memory?", options: ["RAM", "ROM", "Cache", "Virtual Memory"], answer: 1, explanation: "ROM holds the firmware (BIOS/UEFI) needed during computer startup." },
+
+      // Ch 2: Introduction to Operating System (9-16)
+      { id: 9, type: "mcq", topic: "Operating System", question: "Which of the following is an open-source operating system?", options: ["Windows 11", "macOS", "Linux", "iOS"], answer: 2, explanation: "Linux is open-source and freely distributable under the GPL license." },
+      { id: 10, type: "mcq", topic: "Operating System", question: "In Linux, which command is used to display the current working directory?", options: ["ls", "cd", "pwd", "dir"], answer: 2, explanation: "'pwd' stands for Print Working Directory." },
+      { id: 11, type: "mcq", topic: "Operating System", question: "Which Windows shortcut permanently deletes a file bypassing the Recycle Bin?", options: ["Ctrl + Delete", "Shift + Delete", "Alt + Delete", "Delete"], answer: 1, explanation: "Shift + Delete deletes files permanently without moving them to the Recycle Bin." },
+      { id: 12, type: "mcq", topic: "Operating System", question: "What is the core program of the Linux OS that interacts directly with hardware?", options: ["Shell", "Kernel", "Terminal", "GUI"], answer: 1, explanation: "The Kernel manages CPU, memory, and device I/O in Linux." },
+      { id: 13, type: "mcq", topic: "Operating System", question: "Which command removes an empty directory in Linux?", options: ["rm", "rmdir", "del", "erase"], answer: 1, explanation: "'rmdir' deletes empty directories in Linux." },
+      { id: 14, type: "mcq", topic: "Operating System", question: "Which shortcut opens the Windows Task Manager directly?", options: ["Ctrl + Shift + Esc", "Alt + Tab", "Win + E", "Win + D"], answer: 0, explanation: "Ctrl + Shift + Esc immediately opens Task Manager." },
+      { id: 15, type: "mcq", topic: "Operating System", question: "In Linux, which symbol denotes the root directory?", options: ["~", "/", "\\", "$"], answer: 1, explanation: "A single forward slash (/) represents the root directory in Linux." },
+      { id: 16, type: "mcq", topic: "Operating System", question: "Which file system is standard for modern Windows OS drives?", options: ["EXT4", "FAT12", "NTFS", "HFS+"], answer: 2, explanation: "NTFS (New Technology File System) is the default for modern Windows installations." },
+
+      // Ch 3: Word Processing - LibreOffice Writer (17-25)
+      { id: 17, type: "mcq", topic: "LibreOffice Writer", question: "What is the default file extension of a LibreOffice Writer document?", options: [".docx", ".odt", ".ods", ".odp"], answer: 1, explanation: "Writer saves documents in OpenDocument Text (.odt) format." },
+      { id: 18, type: "mcq", topic: "LibreOffice Writer", question: "Which function key runs Spell Check in LibreOffice Writer?", options: ["F5", "F7", "F11", "F12"], answer: 1, explanation: "F7 checks spelling and grammar in LibreOffice Writer." },
+      { id: 19, type: "mcq", topic: "LibreOffice Writer", question: "What is the shortcut key for 'Save As' in LibreOffice Writer?", options: ["Ctrl + S", "Ctrl + Shift + S", "Alt + S", "Ctrl + Alt + S"], answer: 1, explanation: "Ctrl + Shift + S opens the Save As dialog box." },
+      { id: 20, type: "mcq", topic: "LibreOffice Writer", question: "Which shortcut inserts a manual page break in LibreOffice Writer?", options: ["Ctrl + Enter", "Shift + Enter", "Alt + Enter", "Ctrl + P"], answer: 0, explanation: "Ctrl + Enter inserts a new page break at the cursor." },
+      { id: 21, type: "mcq", topic: "LibreOffice Writer", question: "What is the shortcut key for Superscript in LibreOffice Writer?", options: ["Ctrl + Shift + P", "Ctrl + Shift + B", "Ctrl + P", "Ctrl + E"], answer: 0, explanation: "Ctrl + Shift + P applies Superscript; Ctrl + Shift + B applies Subscript." },
+      { id: 22, type: "mcq", topic: "LibreOffice Writer", question: "Which feature creates personalized bulk letters using a data source?", options: ["Track Changes", "Mail Merge", "AutoCorrect", "Watermark"], answer: 1, explanation: "Mail Merge merges a template document with recipient records." },
+      { id: 23, type: "mcq", topic: "LibreOffice Writer", question: "What is the shortcut key for Justify alignment?", options: ["Ctrl + L", "Ctrl + R", "Ctrl + E", "Ctrl + J"], answer: 3, explanation: "Ctrl + J justifies text along both left and right margins." },
+      { id: 24, type: "mcq", topic: "LibreOffice Writer", question: "Which shortcut opens the Print Preview window in LibreOffice Writer?", options: ["Ctrl + P", "Ctrl + Shift + O", "Alt + P", "Ctrl + O"], answer: 1, explanation: "Ctrl + Shift + O toggles Print Preview in LibreOffice." },
+      { id: 25, type: "mcq", topic: "LibreOffice Writer", question: "Which function key opens the Styles sidebar in LibreOffice Writer?", options: ["F7", "F8", "F11", "F12"], answer: 2, explanation: "Pressing F11 toggles the Styles and Formatting deck." },
+
+      // Ch 4: Spreadsheet - LibreOffice Calc (26-34)
+      { id: 26, type: "mcq", topic: "LibreOffice Calc", question: "What is the default file extension of a LibreOffice Calc spreadsheet?", options: [".xlsx", ".odt", ".ods", ".odp"], answer: 2, explanation: "Calc uses the OpenDocument Spreadsheet (.ods) format." },
+      { id: 27, type: "mcq", topic: "LibreOffice Calc", question: "Every formula in LibreOffice Calc must begin with which character?", options: ["#", "=", "$", "@"], answer: 1, explanation: "Formulas always start with an equals (=) sign." },
+      { id: 28, type: "mcq", topic: "LibreOffice Calc", question: "How many rows are available in a LibreOffice Calc worksheet?", options: ["65,536", "1,048,576", "10,000", "32,768"], answer: 1, explanation: "Modern LibreOffice Calc sheets contain 1,048,576 rows." },
+      { id: 29, type: "mcq", topic: "LibreOffice Calc", question: "Which symbol makes a cell reference absolute in Calc?", options: ["$", "&", "%", "!"], answer: 0, explanation: "The dollar sign ($) locks column/row references, e.g., $A$1." },
+      { id: 30, type: "mcq", topic: "LibreOffice Calc", question: "What is the output of =MAX(12, 45, 7, 30) in Calc?", options: ["12", "30", "45", "7"], answer: 2, explanation: "MAX() returns the largest value in the argument list, which is 45." },
+      { id: 31, type: "mcq", topic: "LibreOffice Calc", question: "Which error is displayed when dividing a number by zero in Calc?", options: ["#REF!", "#NAME?", "#DIV/0!", "#VALUE!"], answer: 2, explanation: "#DIV/0! indicates division by zero or an empty denominator." },
+      { id: 32, type: "mcq", topic: "LibreOffice Calc", question: "What is the shortcut key to insert the current date into a Calc cell?", options: ["Ctrl + ;", "Ctrl + Shift + ;", "Alt + D", "Ctrl + D"], answer: 0, explanation: "Ctrl + ; inserts the current date." },
+      { id: 33, type: "mcq", topic: "LibreOffice Calc", question: "Which shortcut opens the Function Wizard in LibreOffice Calc?", options: ["Ctrl + F1", "Ctrl + F2", "Shift + F2", "Alt + F2"], answer: 1, explanation: "Ctrl + F2 launches the Function Wizard." },
+      { id: 34, type: "mcq", topic: "LibreOffice Calc", question: "What is the output of =COUNT(10, \"Hello\", 20, 30)?", options: ["4", "3", "2", "Error"], answer: 1, explanation: "COUNT() counts only numeric entries; here there are 3 numbers." },
+
+      // Ch 5: Presentation - LibreOffice Impress (35-42)
+      { id: 35, type: "mcq", topic: "LibreOffice Impress", question: "What is the default file extension of a LibreOffice Impress presentation?", options: [".pptx", ".odt", ".ods", ".odp"], answer: 3, explanation: "Impress saves files in OpenDocument Presentation (.odp) format." },
+      { id: 36, type: "mcq", topic: "LibreOffice Impress", question: "Which key starts the Slide Show from the FIRST slide in Impress?", options: ["F2", "F5", "Shift + F5", "F7"], answer: 1, explanation: "F5 begins the slideshow from slide 1." },
+      { id: 37, type: "mcq", topic: "LibreOffice Impress", question: "Which shortcut starts the Slide Show from the CURRENT slide?", options: ["F5", "Shift + F5", "Ctrl + F5", "Alt + F5"], answer: 1, explanation: "Shift + F5 plays from the currently active slide." },
+      { id: 38, type: "mcq", topic: "LibreOffice Impress", question: "What is the shortcut key to insert a new slide in Impress?", options: ["Ctrl + N", "Ctrl + M", "Ctrl + I", "Ctrl + S"], answer: 1, explanation: "Ctrl + M inserts a new slide." },
+      { id: 39, type: "mcq", topic: "LibreOffice Impress", question: "Which view is best for rearranging slides using thumbnails?", options: ["Normal View", "Slide Sorter View", "Notes View", "Outline View"], answer: 1, explanation: "Slide Sorter View displays all slide thumbnails in a grid." },
+      { id: 40, type: "mcq", topic: "LibreOffice Impress", question: "Which key exits a running slideshow?", options: ["Enter", "Spacebar", "Esc", "Tab"], answer: 2, explanation: "Esc terminates the active slideshow presentation." },
+      { id: 41, type: "mcq", topic: "LibreOffice Impress", question: "Visual effects when changing from one slide to the next are called:", options: ["Animations", "Slide Transitions", "Slide Master", "Themes"], answer: 1, explanation: "Slide Transitions apply visual effects between slides." },
+      { id: 42, type: "mcq", topic: "LibreOffice Impress", question: "What is the default slide orientation in LibreOffice Impress?", options: ["Portrait", "Landscape", "Square", "Vertical"], answer: 1, explanation: "Slides default to Landscape orientation." },
+
+      // Ch 6: Internet, WWW & Networking (43-50)
+      { id: 43, type: "mcq", topic: "Internet & Networking", question: "What is the bit length of an IPv4 address?", options: ["16 bits", "32 bits", "64 bits", "128 bits"], answer: 1, explanation: "IPv4 addresses are 32 bits long (4 octets)." },
+      { id: 44, type: "mcq", topic: "Internet & Networking", question: "What is the bit length of an IPv6 address?", options: ["32 bits", "64 bits", "128 bits", "256 bits"], answer: 2, explanation: "IPv6 addresses are 128 bits long." },
+      { id: 45, type: "mcq", topic: "Internet & Networking", question: "Which protocol provides secure, encrypted web communication?", options: ["HTTP", "FTP", "HTTPS", "Telnet"], answer: 2, explanation: "HTTPS uses SSL/TLS encryption on top of HTTP." },
+      { id: 46, type: "mcq", topic: "Internet & Networking", question: "Which device connects different networks and routes data packets?", options: ["Hub", "Repeater", "Router", "Switch"], answer: 2, explanation: "A Router forwards packets across distinct IP networks." },
+      { id: 47, type: "mcq", topic: "Internet & Networking", question: "Which service translates domain names into IP addresses?", options: ["DHCP", "DNS", "SMTP", "FTP"], answer: 1, explanation: "DNS (Domain Name System) resolves domain names to IPs." },
+      { id: 48, type: "mcq", topic: "Internet & Networking", question: "What is the default port number for HTTPS?", options: ["21", "25", "80", "443"], answer: 3, explanation: "HTTPS uses port 443; HTTP uses port 80." },
+      { id: 49, type: "mcq", topic: "Internet & Networking", question: "Which topology connects every node to a single central cable?", options: ["Star", "Ring", "Bus", "Mesh"], answer: 2, explanation: "Bus topology shares a single backbone cable." },
+      { id: 50, type: "mcq", topic: "Internet & Networking", question: "Which of the following is a web browser?", options: ["Google", "Bing", "Google Chrome", "DuckDuckGo"], answer: 2, explanation: "Google Chrome is a browser; the others are search engines." },
+
+      // Ch 7: Email, Social Networking & e-Governance (51-57)
+      { id: 51, type: "mcq", topic: "Email & e-Governance", question: "Which email field hides recipients' addresses from one another?", options: ["To", "CC", "BCC", "Subject"], answer: 2, explanation: "BCC (Blind Carbon Copy) keeps recipient lists private." },
+      { id: 52, type: "mcq", topic: "Email & e-Governance", question: "Which protocol is used for sending outgoing emails?", options: ["POP3", "IMAP", "SMTP", "HTTP"], answer: 2, explanation: "SMTP (Simple Mail Transfer Protocol) handles outgoing mail." },
+      { id: 53, type: "mcq", topic: "Email & e-Governance", question: "What is the full form of UMANG?", options: ["Unified Mobile Application for New-age Governance", "Universal Mobile App for National Growth", "Urban Mobile App for Net Governance", "Unified Messaging App for Governance"], answer: 0, explanation: "UMANG integrates central and state government services into one app." },
+      { id: 54, type: "mcq", topic: "Email & e-Governance", question: "Which Indian platform stores verified digital documents like PAN and Aadhaar?", options: ["DigiLocker", "IRCTC", "BHIM", "SWAYAM"], answer: 0, explanation: "DigiLocker is the official cloud repository for digital documents." },
+      { id: 55, type: "mcq", topic: "Email & e-Governance", question: "What is the maximum direct attachment size allowed in Gmail?", options: ["10 MB", "15 MB", "25 MB", "50 MB"], answer: 2, explanation: "Gmail limits direct attachments to 25 MB." },
+      { id: 56, type: "mcq", topic: "Email & e-Governance", question: "Unsolicited bulk advertising emails are known as:", options: ["Drafts", "Spam", "Archive", "Sent"], answer: 1, explanation: "Spam refers to unwanted junk emails." },
+      { id: 57, type: "mcq", topic: "Email & e-Governance", question: "Which e-Governance model represents Government-to-Citizen services?", options: ["G2B", "G2C", "G2G", "G2E"], answer: 1, explanation: "G2C delivers public services directly to citizens." },
+
+      // Ch 8: Digital Financial Tools (58-64)
+      { id: 58, type: "mcq", topic: "Digital Financial Tools", question: "What is the full form of UPI?", options: ["Unified Payments Interface", "Universal Payment India", "Unique Payment Interface", "United Payments Internet"], answer: 0, explanation: "UPI (Unified Payments Interface) is developed by NPCI." },
+      { id: 59, type: "mcq", topic: "Digital Financial Tools", question: "What is the minimum transaction limit for RTGS in India?", options: ["₹10,000", "₹50,000", "₹1,00,000", "₹2,00,000"], answer: 3, explanation: "RTGS requires a minimum transfer value of ₹2 lakh." },
+      { id: 60, type: "mcq", topic: "Digital Financial Tools", question: "How many characters are in an Indian IFSC code?", options: ["9", "10", "11", "12"], answer: 2, explanation: "IFSC is an 11-character alphanumeric code." },
+      { id: 61, type: "mcq", topic: "Digital Financial Tools", question: "Which USSD code enables mobile banking without internet in India?", options: ["*121#", "*99#", "*100#", "*444#"], answer: 1, explanation: "*99# provides offline USSD-based banking via NPCI." },
+      { id: 62, type: "mcq", topic: "Digital Financial Tools", question: "What does AEPS stand for?", options: ["Aadhaar Enabled Payment System", "Automated Electronic Payment Service", "Advanced E-Payment System", "Aadhaar Electronic Portal Service"], answer: 0, explanation: "AEPS enables banking using Aadhaar biometric authentication." },
+      { id: 63, type: "mcq", topic: "Digital Financial Tools", question: "What is the full form of CVV on bank cards?", options: ["Card Verification Value", "Card Validation View", "Central Verification Value", "Credit Verification View"], answer: 0, explanation: "CVV stands for Card Verification Value." },
+      { id: 64, type: "mcq", topic: "Digital Financial Tools", question: "Which organization developed UPI, IMPS, BHIM, and RuPay?", options: ["RBI", "NPCI", "SEBI", "SBI"], answer: 1, explanation: "NPCI (National Payments Corporation of India) built these systems." },
+
+      // Ch 9: FutureSkills & Cyber Security (65-70)
+      { id: 65, type: "mcq", topic: "FutureSkills & Security", question: "What is the full form of IoT?", options: ["Internet of Technology", "Internet of Things", "Integration of Things", "Internal Online Tools"], answer: 1, explanation: "IoT connects physical smart devices over the internet." },
+      { id: 66, type: "mcq", topic: "FutureSkills & Security", question: "Which malware encrypts user files and demands a ransom payment?", options: ["Adware", "Ransomware", "Spyware", "Worm"], answer: 1, explanation: "Ransomware locks files and demands money for decryption." },
+      { id: 67, type: "mcq", topic: "FutureSkills & Security", question: "Which cloud service model provides ready-to-use software over the web?", options: ["IaaS", "PaaS", "SaaS", "DaaS"], answer: 2, explanation: "SaaS (Software as a Service) delivers complete apps online." },
+      { id: 68, type: "mcq", topic: "FutureSkills & Security", question: "Which security tool filters incoming and outgoing network traffic?", options: ["Compiler", "Firewall", "Defragmenter", "Browser"], answer: 1, explanation: "A Firewall enforces security rules on network traffic." },
+      { id: 69, type: "mcq", topic: "FutureSkills & Security", question: "Which technology builds 3D physical objects layer by layer?", options: ["VR", "3D Printing", "Blockchain", "Big Data"], answer: 1, explanation: "3D Printing is also called additive manufacturing." },
+      { id: 70, type: "mcq", topic: "FutureSkills & Security", question: "Blockchain is best known as the decentralized ledger powering:", options: ["Word Processors", "Cryptocurrencies", "Browsers", "Antivirus"], answer: 1, explanation: "Blockchain underpins decentralized cryptocurrencies like Bitcoin." },
+
+      // ==================== Q71–Q85: 15 MATCHING QUESTIONS ====================
+      {
+        id: 71, type: "matching", topic: "LibreOffice Writer",
+        question: "Match the LibreOffice Writer shortcuts in Column A with their functions in Column B:",
+        matchA: ["1. Ctrl + J", "2. Ctrl + Shift + P", "3. F7", "4. Ctrl + Enter"],
+        matchB: ["A. Superscript", "B. Justify Alignment", "C. Insert Page Break", "D. Spelling & Grammar Check"],
+        options: ["1-B, 2-A, 3-D, 4-C", "1-A, 2-B, 3-C, 4-D", "1-D, 2-C, 3-B, 4-A", "1-B, 2-D, 3-A, 4-C"],
+        answer: 0,
+        explanation: "Ctrl+J = Justify, Ctrl+Shift+P = Superscript, F7 = Spell Check, Ctrl+Enter = Page Break."
+      },
+      {
+        id: 72, type: "matching", topic: "LibreOffice Calc",
+        question: "Match the LibreOffice Calc functions in Column A with their descriptions in Column B:",
+        matchA: ["1. =SUM()", "2. =AVERAGE()", "3. =MAX()", "4. =COUNT()"],
+        matchB: ["A. Counts cells with numbers", "B. Finds arithmetic mean", "C. Adds values together", "D. Returns highest value"],
+        options: ["1-C, 2-B, 3-D, 4-A", "1-B, 2-C, 3-A, 4-D", "1-C, 2-D, 3-B, 4-A", "1-A, 2-B, 3-D, 4-C"],
+        answer: 0,
+        explanation: "SUM adds, AVERAGE computes mean, MAX returns largest, COUNT counts numeric cells."
+      },
+      {
+        id: 73, type: "matching", topic: "LibreOffice Suite",
+        question: "Match the LibreOffice applications in Column A with their default file extensions in Column B:",
+        matchA: ["1. Writer", "2. Calc", "3. Impress", "4. Base"],
+        matchB: ["A. .ods", "B. .odp", "C. .odt", "D. .odb"],
+        options: ["1-C, 2-A, 3-B, 4-D", "1-A, 2-C, 3-D, 4-B", "1-C, 2-B, 3-A, 4-D", "1-D, 2-A, 3-B, 4-C"],
+        answer: 0,
+        explanation: "Writer=.odt, Calc=.ods, Impress=.odp, Base=.odb."
+      },
+      {
+        id: 74, type: "matching", topic: "Operating System",
+        question: "Match the Linux commands in Column A with their functions in Column B:",
+        matchA: ["1. ls", "2. pwd", "3. cd", "4. mkdir"],
+        matchB: ["A. Change directory", "B. List files & folders", "C. Create new directory", "D. Print working directory"],
+        options: ["1-B, 2-D, 3-A, 4-C", "1-A, 2-B, 3-C, 4-D", "1-B, 2-A, 3-D, 4-C", "1-D, 2-C, 3-A, 4-B"],
+        answer: 0,
+        explanation: "ls lists files, pwd prints path, cd changes folder, mkdir creates folder."
+      },
+      {
+        id: 75, type: "matching", topic: "Internet & Networking",
+        question: "Match the network devices in Column A with their primary role in Column B:",
+        matchA: ["1. Router", "2. Switch", "3. Repeater", "4. Modem"],
+        matchB: ["A. Regenerates weak signals", "B. Modulates/Demodulates signals", "C. Connects different networks", "D. Connects devices inside LAN"],
+        options: ["1-C, 2-D, 3-A, 4-B", "1-D, 2-C, 3-B, 4-A", "1-C, 2-A, 3-D, 4-B", "1-A, 2-D, 3-C, 4-B"],
+        answer: 0,
+        explanation: "Router connects networks, Switch connects LAN devices, Repeater boosts signals, Modem modulates/demodulates."
+      },
+      {
+        id: 76, type: "matching", topic: "Internet & Networking",
+        question: "Match the Internet protocols in Column A with their default port numbers in Column B:",
+        matchA: ["1. HTTP", "2. HTTPS", "3. FTP (Control)", "4. SMTP"],
+        matchB: ["A. Port 25", "B. Port 80", "C. Port 443", "D. Port 21"],
+        options: ["1-B, 2-C, 3-D, 4-A", "1-C, 2-B, 3-A, 4-D", "1-B, 2-D, 3-C, 4-A", "1-A, 2-C, 3-D, 4-B"],
+        answer: 0,
+        explanation: "HTTP=80, HTTPS=443, FTP=21, SMTP=25."
+      },
+      {
+        id: 77, type: "matching", topic: "Digital Financial Tools",
+        question: "Match the digital payment terms in Column A with their key features in Column B:",
+        matchA: ["1. RTGS", "2. AEPS", "3. *99#", "4. UPI"],
+        matchB: ["A. Biometric Aadhaar banking", "B. Offline USSD mobile banking", "C. Minimum ₹2 lakh transfer", "D. Instant VPA-based payment"],
+        options: ["1-C, 2-A, 3-B, 4-D", "1-A, 2-C, 3-D, 4-B", "1-C, 2-B, 3-A, 4-D", "1-D, 2-A, 3-B, 4-C"],
+        answer: 0,
+        explanation: "RTGS = ₹2L min, AEPS = Aadhaar biometric, *99# = USSD offline, UPI = VPA instant transfer."
+      },
+      {
+        id: 78, type: "matching", topic: "FutureSkills & Security",
+        question: "Match the Cyber Security threats in Column A with their descriptions in Column B:",
+        matchA: ["1. Phishing", "2. Ransomware", "3. Spyware", "4. DDoS"],
+        matchB: ["A. Encrypts files for ransom", "B. Floods server with traffic", "C. Secretly monitors user activity", "D. Fake emails to steal credentials"],
+        options: ["1-D, 2-A, 3-C, 4-B", "1-A, 2-D, 3-B, 4-C", "1-D, 2-C, 3-A, 4-B", "1-C, 2-A, 3-D, 4-B"],
+        answer: 0,
+        explanation: "Phishing=fake emails, Ransomware=encrypts for ransom, Spyware=monitors silently, DDoS=traffic flood."
+      },
+      {
+        id: 79, type: "matching", topic: "FutureSkills & Security",
+        question: "Match the Cloud Computing models in Column A with their examples in Column B:",
+        matchA: ["1. SaaS", "2. PaaS", "3. IaaS", "4. Public Cloud"],
+        matchB: ["A. Virtual servers & storage", "B. Ready web apps like Gmail", "C. Open cloud shared by users", "D. App development platform"],
+        options: ["1-B, 2-D, 3-A, 4-C", "1-A, 2-B, 3-C, 4-D", "1-B, 2-A, 3-D, 4-C", "1-D, 2-B, 3-A, 4-C"],
+        answer: 0,
+        explanation: "SaaS=Gmail/apps, PaaS=dev platforms, IaaS=virtual hardware, Public Cloud=shared cloud."
+      },
+      {
+        id: 80, type: "matching", topic: "Introduction to Computer",
+        question: "Match the Memory Units in Column A with their equivalent values in Column B:",
+        matchA: ["1. 1 Nibble", "2. 1 Byte", "3. 1 KB", "4. 1 TB"],
+        matchB: ["A. 1024 Bytes", "B. 4 Bits", "C. 1024 GB", "D. 8 Bits"],
+        options: ["1-B, 2-D, 3-A, 4-C", "1-D, 2-B, 3-A, 4-C", "1-B, 2-A, 3-D, 4-C", "1-A, 2-D, 3-B, 4-C"],
+        answer: 0,
+        explanation: "1 Nibble=4 bits, 1 Byte=8 bits, 1 KB=1024 Bytes, 1 TB=1024 GB."
+      },
+      {
+        id: 81, type: "matching", topic: "Email & e-Governance",
+        question: "Match the e-Governance portals in Column A with their purpose in Column B:",
+        matchA: ["1. DigiLocker", "2. UMANG", "3. IRCTC", "4. SWAYAM"],
+        matchB: ["A. Train ticket booking", "B. Online MOOC courses", "C. Unified govt. mobile app", "D. Digital document wallet"],
+        options: ["1-D, 2-C, 3-A, 4-B", "1-C, 2-D, 3-B, 4-A", "1-D, 2-A, 3-C, 4-B", "1-B, 2-C, 3-A, 4-D"],
+        answer: 0,
+        explanation: "DigiLocker=documents, UMANG=unified govt app, IRCTC=railways, SWAYAM=online education."
+      },
+      {
+        id: 82, type: "matching", topic: "LibreOffice Impress",
+        question: "Match the LibreOffice Impress shortcuts in Column A with their actions in Column B:",
+        matchA: ["1. F5", "2. Shift + F5", "3. Ctrl + M", "4. Esc"],
+        matchB: ["A. Insert new slide", "B. End running slideshow", "C. Start show from first slide", "D. Start show from current slide"],
+        options: ["1-C, 2-D, 3-A, 4-B", "1-D, 2-C, 3-B, 4-A", "1-C, 2-A, 3-D, 4-B", "1-B, 2-D, 3-A, 4-C"],
+        answer: 0,
+        explanation: "F5=start from 1st, Shift+F5=current slide, Ctrl+M=new slide, Esc=exit show."
+      },
+      {
+        id: 83, type: "matching", topic: "Email & e-Governance",
+        question: "Match the Email protocols/fields in Column A with their roles in Column B:",
+        matchA: ["1. SMTP", "2. IMAP", "3. POP3", "4. BCC"],
+        matchB: ["A. Hides recipient email IDs", "B. Downloads mail to device", "C. Sends outgoing email", "D. Syncs mail on server"],
+        options: ["1-C, 2-D, 3-B, 4-A", "1-D, 2-C, 3-A, 4-B", "1-C, 2-B, 3-D, 4-A", "1-A, 2-D, 3-B, 4-C"],
+        answer: 0,
+        explanation: "SMTP sends, IMAP syncs on server, POP3 downloads, BCC hides recipients."
+      },
+      {
+        id: 84, type: "matching", topic: "Internet & Networking",
+        question: "Match the Network types in Column A with their typical coverage area in Column B:",
+        matchA: ["1. PAN", "2. LAN", "3. MAN", "4. WAN"],
+        matchB: ["A. City-wide area", "B. Global/Country-wide", "C. Few meters (Bluetooth)", "D. Building or campus"],
+        options: ["1-C, 2-D, 3-A, 4-B", "1-D, 2-C, 3-A, 4-B", "1-C, 2-A, 3-D, 4-B", "1-B, 2-D, 3-A, 4-C"],
+        answer: 0,
+        explanation: "PAN=personal meters, LAN=building, MAN=city, WAN=countries/global."
+      },
+      {
+        id: 85, type: "matching", topic: "FutureSkills & Security",
+        question: "Match the FutureSkills technologies in Column A with their primary focus in Column B:",
+        matchA: ["1. AI", "2. IoT", "3. Blockchain", "4. 3D Printing"],
+        matchB: ["A. Decentralized immutable ledger", "B. Layer-by-layer object creation", "C. Smart connected sensors", "D. Machine human-like intelligence"],
+        options: ["1-D, 2-C, 3-A, 4-B", "1-C, 2-D, 3-B, 4-A", "1-D, 2-A, 3-C, 4-B", "1-B, 2-C, 3-A, 4-D"],
+        answer: 0,
+        explanation: "AI=intelligence, IoT=connected devices, Blockchain=ledger, 3D Printing=additive manufacturing."
+      },
+
+      // ==================== Q86–Q100: 15 STATEMENT-BASED QUESTIONS ====================
+      {
+        id: 86, type: "statement", topic: "Introduction to Computer",
+        question: "Evaluate the following two statements regarding Computer Memory:",
+        stmt1: "RAM is volatile memory, meaning its contents are lost when power is turned off.",
+        stmt2: "ROM is non-volatile memory and permanently stores the BIOS firmware.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 0,
+        explanation: "Both statements are true: RAM is volatile, whereas ROM is non-volatile and retains BIOS."
+      },
+      {
+        id: 87, type: "statement", topic: "LibreOffice Calc",
+        question: "Read the statements carefully about cell referencing in LibreOffice Calc:",
+        stmt1: "Relative cell references (like A1) change automatically when a formula is copied to another cell.",
+        stmt2: "Absolute cell references (like $A$1) remain fixed even when the formula is copied elsewhere.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 0,
+        explanation: "Both statements accurately describe relative and absolute cell referencing in Calc."
+      },
+      {
+        id: 88, type: "statement", topic: "LibreOffice Writer",
+        question: "Consider the following statements about Mail Merge in LibreOffice Writer:",
+        stmt1: "Mail Merge allows sending personalized letters to multiple recipients using a single template.",
+        stmt2: "Mail Merge requires creating a separate document file manually for every single recipient before merging.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 1,
+        explanation: "Statement I is true; Statement II is false because Mail Merge automates generation from one data source."
+      },
+      {
+        id: 89, type: "statement", topic: "LibreOffice Impress",
+        question: "Evaluate the statements about LibreOffice Impress:",
+        stmt1: "Slide Master allows applying a uniform background, logo, and font across all slides.",
+        stmt2: "Pressing F5 starts the Slide Show from the currently selected slide.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 1,
+        explanation: "Statement I is true. Statement II is false because F5 starts from the FIRST slide (Shift+F5 starts from current)."
+      },
+      {
+        id: 90, type: "statement", topic: "Internet & Networking",
+        question: "Read the statements regarding TCP and UDP protocols:",
+        stmt1: "TCP is a connection-oriented protocol that ensures reliable, ordered delivery of packets.",
+        stmt2: "UDP is a connectionless protocol that is faster but does not guarantee packet delivery.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 0,
+        explanation: "Both statements are true: TCP is reliable/connection-oriented, UDP is fast/connectionless."
+      },
+      {
+        id: 91, type: "statement", topic: "Internet & Networking",
+        question: "Consider the following statements about HTTP and HTTPS:",
+        stmt1: "HTTPS encrypts data exchanged between the browser and web server using SSL/TLS.",
+        stmt2: "HTTP uses default port 443, whereas HTTPS uses default port 80.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 1,
+        explanation: "Statement I is true. Statement II is false because HTTP uses port 80 and HTTPS uses port 443."
+      },
+      {
+        id: 92, type: "statement", topic: "Digital Financial Tools",
+        question: "Evaluate the statements regarding NEFT and RTGS:",
+        stmt1: "RTGS settles high-value transactions immediately in real time with a minimum limit of ₹2 lakh.",
+        stmt2: "NEFT has a minimum transaction limit of ₹1 lakh.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 1,
+        explanation: "Statement I is true. Statement II is false because NEFT has NO minimum transaction limit."
+      },
+      {
+        id: 93, type: "statement", topic: "FutureSkills & Security",
+        question: "Read the statements about Phishing and Pharming:",
+        stmt1: "Phishing uses deceptive emails or messages to trick users into revealing sensitive information.",
+        stmt2: "Pharming redirects users from a legitimate website to a fraudulent one by manipulating DNS or hosts files.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 0,
+        explanation: "Both statements accurately define phishing and pharming attacks."
+      },
+      {
+        id: 94, type: "statement", topic: "FutureSkills & Security",
+        question: "Consider the following statements about Cloud Computing:",
+        stmt1: "SaaS provides complete, ready-to-use software applications over the internet.",
+        stmt2: "IaaS provides only software applications and never offers virtualized hardware resources.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 1,
+        explanation: "Statement I is true. Statement II is false because IaaS specifically provides virtual servers, storage, and networking."
+      },
+      {
+        id: 95, type: "statement", topic: "FutureSkills & Security",
+        question: "Evaluate the statements regarding IoT and AI:",
+        stmt1: "IoT connects everyday physical devices equipped with sensors to the internet for data exchange.",
+        stmt2: "Artificial Intelligence enables machines to mimic human reasoning, learning, and decision-making.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 0,
+        explanation: "Both Statement I and Statement II are true."
+      },
+      {
+        id: 96, type: "statement", topic: "FutureSkills & Security",
+        question: "Consider the statements about Blockchain technology:",
+        stmt1: "Blockchain is a centralized database owned and altered freely by a single administrator.",
+        stmt2: "Records added to a blockchain are cryptographically linked and extremely difficult to tamper with.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 2,
+        explanation: "Statement I is false (Blockchain is decentralized). Statement II is true."
+      },
+      {
+        id: 97, type: "statement", topic: "Operating System",
+        question: "Evaluate the following statements about Linux file permissions:",
+        stmt1: "In Linux, 'r', 'w', and 'x' represent read, write, and execute permissions respectively.",
+        stmt2: "The command 'chmod' is used to change file and directory permissions in Linux.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 0,
+        explanation: "Both statements about Linux permissions and chmod are true."
+      },
+      {
+        id: 98, type: "statement", topic: "Internet & Networking",
+        question: "Read the statements regarding IPv4 and IPv6:",
+        stmt1: "IPv4 uses a 32-bit address format, whereas IPv6 uses a 128-bit address format.",
+        stmt2: "IPv6 was introduced to solve the exhaustion of available IPv4 addresses.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 0,
+        explanation: "Both statements are correct."
+      },
+      {
+        id: 99, type: "statement", topic: "FutureSkills & Security",
+        question: "Evaluate the statements about Digital Signatures:",
+        stmt1: "A Digital Signature is merely a scanned photograph of a handwritten signature pasted on a PDF.",
+        stmt2: "Digital Signatures use asymmetric cryptography to verify authenticity and document integrity.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 2,
+        explanation: "Statement I is false (a scanned image is not a cryptographic digital signature). Statement II is true."
+      },
+      {
+        id: 100, type: "statement", topic: "Digital Financial Tools",
+        question: "Consider the statements regarding e-KYC in India:",
+        stmt1: "e-KYC stands for electronic Know Your Customer, enabling paperless identity verification.",
+        stmt2: "e-KYC always requires submitting physical photocopies in person at a bank branch.",
+        options: ["Both Statement I and Statement II are true", "Statement I is true, but Statement II is false", "Statement I is false, but Statement II is true", "Both Statement I and Statement II are false"],
+        answer: 1,
+        explanation: "Statement I is true. Statement II is false because e-KYC is digital and paperless."
+      }
+    ];
+
+    // State
+    let currentIndex = 0;
+    let studentName = "Guest";
+    let studentRoll = "";
+    let mode = "exam"; // "exam" | "practice"
+    let activeSectionFilter = "all"; // "all" | "mcq" | "matching" | "statement"
+    let timerSeconds = 90 * 60;
+    let timerInterval = null;
+    let startTime = null;
+    let isSubmitted = false;
+
+    let states = QUESTIONS.map(() => ({ selected: null, marked: false, visited: false }));
+
+    // DOM Elements
+    const startScreen = document.getElementById("start-screen");
+    const examScreen = document.getElementById("exam-screen");
+    const resultScreen = document.getElementById("result-screen");
+    const headerControls = document.getElementById("header-exam-controls");
+    const headerStudentName = document.getElementById("header-student-name");
+    const modeToggleBtn = document.getElementById("mode-toggle-btn");
+    const timerDisplay = document.getElementById("timer-display");
+    const timerBox = document.getElementById("timer-box");
+
+    const qNumber = document.getElementById("q-number");
+    const qTypeBadge = document.getElementById("q-type-badge");
+    const qTopic = document.getElementById("q-topic");
+    const qStatusPill = document.getElementById("q-status-pill");
+    const qText = document.getElementById("q-text");
+    const qSpecialContent = document.getElementById("q-special-content");
+    const optionsContainer = document.getElementById("options-container");
+    const practiceFeedback = document.getElementById("practice-feedback");
+    const practiceFeedbackTitle = document.getElementById("practice-feedback-title");
+    const practiceFeedbackExp = document.getElementById("practice-feedback-exp");
+
+    const paletteGrid = document.getElementById("palette-grid");
+    const paletteSidebar = document.getElementById("palette-sidebar");
+    const paletteBackdrop = document.getElementById("palette-backdrop");
+
+    // Helper: Format MM:SS
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60).toString().padStart(2, "0");
+      const s = (sec % 60).toString().padStart(2, "0");
+      return `${m}:${s}`;
+    }
+
+    // Mode radio card highlight
+    document.querySelectorAll('input[name="start-mode"]').forEach(radio => {
+      radio.addEventListener("change", () => {
+        const isExam = radio.value === "exam";
+        document.getElementById("card-mode-exam").className = isExam
+          ? "flex items-start gap-3 p-4 rounded-2xl border-2 border-indigo-700 bg-indigo-50/70 cursor-pointer transition"
+          : "flex items-start gap-3 p-4 rounded-2xl border-2 border-slate-200 hover:border-indigo-300 bg-white cursor-pointer transition";
+        document.getElementById("card-mode-practice").className = !isExam
+          ? "flex items-start gap-3 p-4 rounded-2xl border-2 border-indigo-700 bg-indigo-50/70 cursor-pointer transition"
+          : "flex items-start gap-3 p-4 rounded-2xl border-2 border-slate-200 hover:border-indigo-300 bg-white cursor-pointer transition";
+      });
+    });
+
+    // Start Test
+    document.getElementById("start-test-btn").addEventListener("click", () => {
+      const nameInput = document.getElementById("student-name-input");
+      const rollInput = document.getElementById("student-roll-input");
+      const nameVal = nameInput.value.trim();
+      const err = document.getElementById("name-error");
+
+      if (!nameVal) {
+        err.classList.remove("hidden");
+        nameInput.focus();
+        return;
+      }
+      err.classList.add("hidden");
+      studentName = nameVal;
+      studentRoll = rollInput.value.trim();
+      mode = document.querySelector('input[name="start-mode"]:checked').value;
+
+      headerStudentName.textContent = studentName;
+      updateModeButtonUI();
+
+      startScreen.classList.add("hidden");
+      resultScreen.classList.add("hidden");
+      examScreen.classList.remove("hidden");
+      headerControls.classList.remove("hidden");
+
+      startTime = Date.now();
+      startTimer();
+      buildPalette();
+      goToQuestion(0);
+    });
+
+    function updateModeButtonUI() {
+      if (mode === "exam") {
+        modeToggleBtn.textContent = "Exam Mode";
+        modeToggleBtn.className = "text-xs font-semibold px-3 py-1.5 rounded-xl border border-white/20 bg-indigo-700 hover:bg-indigo-600 transition cursor-pointer";
+      } else {
+        modeToggleBtn.textContent = "Practice Mode";
+        modeToggleBtn.className = "text-xs font-semibold px-3 py-1.5 rounded-xl border border-white/20 bg-emerald-600 hover:bg-emerald-500 transition cursor-pointer";
+      }
+    }
+
+    modeToggleBtn.addEventListener("click", () => {
+      mode = mode === "exam" ? "practice" : "exam";
+      updateModeButtonUI();
+      renderQuestion();
+    });
+
+    // Timer
+    function startTimer() {
+      clearInterval(timerInterval);
+      timerSeconds = 90 * 60;
+      timerDisplay.textContent = formatTime(timerSeconds);
+      timerBox.classList.remove("bg-rose-700", "animate-pulse");
+
+      timerInterval = setInterval(() => {
+        timerSeconds--;
+        timerDisplay.textContent = formatTime(timerSeconds);
+        if (timerSeconds <= 300) {
+          timerBox.classList.add("bg-rose-700", "animate-pulse");
+        }
+        if (timerSeconds <= 0) {
+          clearInterval(timerInterval);
+          submitTest();
+        }
+      }, 1000);
+    }
+
+    // Section Filter Tabs inside Palette
+    document.querySelectorAll(".sec-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        activeSectionFilter = tab.dataset.section;
+        document.querySelectorAll(".sec-tab").forEach(t => {
+          t.className = "sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer transition";
+        });
+        tab.className = "sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-indigo-800 text-white cursor-pointer transition";
+        buildPalette();
+        // Jump to first question of that section
+        const firstMatch = QUESTIONS.findIndex(q => activeSectionFilter === "all" || q.type === activeSectionFilter);
+        if (firstMatch !== -1 && (activeSectionFilter !== "all" && QUESTIONS[currentIndex].type !== activeSectionFilter)) {
+          goToQuestion(firstMatch);
+        }
+      });
+    });
+
+    // Build Palette Buttons
+    function buildPalette() {
+      paletteGrid.innerHTML = "";
+      QUESTIONS.forEach((q, idx) => {
+        if (activeSectionFilter !== "all" && q.type !== activeSectionFilter) return;
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.id = `pal-${idx}`;
+        btn.textContent = q.id;
+        btn.className = "h-9 rounded-xl font-bold text-xs transition flex items-center justify-center relative border cursor-pointer";
+        btn.addEventListener("click", () => {
+          goToQuestion(idx);
+          closeMobilePalette();
+        });
+        paletteGrid.appendChild(btn);
+      });
+      updatePalette();
+    }
+
+    // Update Palette colors & summary counts
+    function updatePalette() {
+      let answered = 0, notAnswered = 0, marked = 0, notVisited = 0, ansMarked = 0;
+
+      states.forEach((st, idx) => {
+        if (!st.visited) notVisited++;
+        else if (st.selected !== null && st.marked) { ansMarked++; answered++; marked++; }
+        else if (st.marked) marked++;
+        else if (st.selected !== null) answered++;
+        else notAnswered++;
+
+        const btn = document.getElementById(`pal-${idx}`);
+        if (!btn) return;
+
+        let cls = "h-9 rounded-xl font-bold text-xs transition flex items-center justify-center relative border cursor-pointer ";
+        let dotHtml = "";
+
+        if (!st.visited) {
+          cls += "bg-slate-100 text-slate-700 border-slate-300 hover:bg-slate-200";
+        } else if (st.selected !== null && st.marked) {
+          cls += "bg-indigo-600 text-white border-indigo-700 shadow-sm";
+          dotHtml = `<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-emerald-400 border border-white"></span>`;
+        } else if (st.marked) {
+          cls += "bg-amber-500 text-white border-amber-600 shadow-sm";
+        } else if (st.selected !== null) {
+          cls += "bg-emerald-600 text-white border-emerald-700 shadow-sm";
+        } else {
+          cls += "bg-rose-500 text-white border-rose-600 shadow-sm";
+        }
+
+        if (idx === currentIndex) {
+          cls += " ring-2 ring-offset-1 ring-slate-900 scale-105 z-10";
+        }
+
+        btn.className = cls;
+        btn.innerHTML = `${QUESTIONS[idx].id}${dotHtml}`;
+      });
+
+      document.getElementById("count-answered").textContent = answered;
+      document.getElementById("count-not-answered").textContent = notAnswered;
+      document.getElementById("count-marked").textContent = marked;
+      document.getElementById("count-not-visited").textContent = notVisited;
+      document.getElementById("count-ans-marked").textContent = ansMarked;
+    }
+
+    // Build Special HTML for Matching Table or Statement Callout Boxes
+    function renderSpecialBlock(qObj) {
+      if (qObj.type === "matching") {
+        const rows = qObj.matchA.map((a, i) => `
+          <tr class="border-t border-slate-200 ${i % 2 === 0 ? 'bg-white' : 'bg-slate-50/70'}">
+            <td class="px-3.5 py-2.5 text-sm font-medium text-slate-800 border-r border-slate-200">${a}</td>
+            <td class="px-3.5 py-2.5 text-sm font-medium text-slate-800">${qObj.matchB[i]}</td>
+          </tr>
+        `).join("");
+        return `
+          <div class="overflow-x-auto rounded-2xl border border-teal-200 shadow-xs">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-teal-700 text-white text-xs sm:text-sm uppercase tracking-wider">
+                  <th class="px-3.5 py-2.5 border-r border-teal-600 w-1/2">Column A</th>
+                  <th class="px-3.5 py-2.5 w-1/2">Column B</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+        `;
+      } else if (qObj.type === "statement") {
+        return `
+          <div class="space-y-3">
+            <div class="p-4 rounded-2xl bg-violet-50 border border-violet-200">
+              <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-violet-700 bg-white border border-violet-200 px-2 py-0.5 rounded-md mb-1.5">Statement I</span>
+              <p class="text-sm sm:text-base font-medium text-slate-800 leading-relaxed">${qObj.stmt1}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-indigo-50 border border-indigo-200">
+              <span class="inline-block text-[11px] font-extrabold uppercase tracking-wider text-indigo-700 bg-white border border-indigo-200 px-2 py-0.5 rounded-md mb-1.5">Statement II</span>
+              <p class="text-sm sm:text-base font-medium text-slate-800 leading-relaxed">${qObj.stmt2}</p>
+            </div>
+          </div>
+        `;
+      }
+      return "";
+    }
+
+    function goToQuestion(idx) {
+      if (idx < 0 || idx >= QUESTIONS.length) return;
+      currentIndex = idx;
+      states[idx].visited = true;
+      renderQuestion();
+      updatePalette();
+    }
+
+    function renderQuestion() {
+      const qObj = QUESTIONS[currentIndex];
+      const st = states[currentIndex];
+
+      qNumber.textContent = qObj.id;
+      qTopic.textContent = qObj.topic;
+      qText.textContent = qObj.question;
+
+      // Type Badge
+      if (qObj.type === "mcq") {
+        qTypeBadge.textContent = "Standard MCQ";
+        qTypeBadge.className = "text-[11px] sm:text-xs font-bold px-2.5 py-1 rounded-lg border bg-indigo-50 text-indigo-700 border-indigo-200";
+      } else if (qObj.type === "matching") {
+        qTypeBadge.textContent = "Match the Column";
+        qTypeBadge.className = "text-[11px] sm:text-xs font-bold px-2.5 py-1 rounded-lg border bg-teal-50 text-teal-700 border-teal-200";
+      } else {
+        qTypeBadge.textContent = "Statement-Based";
+        qTypeBadge.className = "text-[11px] sm:text-xs font-bold px-2.5 py-1 rounded-lg border bg-violet-50 text-violet-700 border-violet-200";
+      }
+
+      // Status Pill
+      if (st.selected !== null && st.marked) {
+        qStatusPill.textContent = "Answered & Marked";
+        qStatusPill.className = "px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-800 border border-indigo-300";
+      } else if (st.marked) {
+        qStatusPill.textContent = "Marked for Review";
+        qStatusPill.className = "px-2 py-0.5 rounded-md bg-amber-100 text-amber-800 border border-amber-300";
+      } else if (st.selected !== null) {
+        qStatusPill.textContent = "Answered";
+        qStatusPill.className = "px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 border border-emerald-300";
+      } else {
+        qStatusPill.textContent = "Not Answered";
+        qStatusPill.className = "px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 border border-rose-300";
+      }
+
+      // Special Content Block
+      const specialHtml = renderSpecialBlock(qObj);
+      if (specialHtml) {
+        qSpecialContent.innerHTML = specialHtml;
+        qSpecialContent.classList.remove("hidden");
+      } else {
+        qSpecialContent.innerHTML = "";
+        qSpecialContent.classList.add("hidden");
+      }
+
+      // Options
+      const letters = ["A", "B", "C", "D"];
+      optionsContainer.innerHTML = "";
+      qObj.options.forEach((opt, i) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const isSelected = st.selected === i;
+
+        let optCls = "w-full text-left p-4 rounded-2xl border-2 transition flex items-center gap-3.5 cursor-pointer ";
+        let badgeCls = "w-8 h-8 rounded-xl font-bold text-sm flex items-center justify-center shrink-0 border ";
+
+        if (mode === "practice" && st.selected !== null) {
+          if (i === qObj.answer) {
+            optCls += "border-emerald-500 bg-emerald-50 text-emerald-950";
+            badgeCls += "bg-emerald-600 text-white border-emerald-600";
+          } else if (isSelected && i !== qObj.answer) {
+            optCls += "border-rose-500 bg-rose-50 text-rose-950";
+            badgeCls += "bg-rose-600 text-white border-rose-600";
+          } else {
+            optCls += "border-slate-200 bg-white text-slate-500";
+            badgeCls += "bg-slate-100 text-slate-500 border-slate-200";
+          }
+        } else {
+          if (isSelected) {
+            optCls += "border-indigo-700 bg-indigo-50 text-indigo-950 shadow-xs";
+            badgeCls += "bg-indigo-800 text-white border-indigo-800";
+          } else {
+            optCls += "border-slate-200 bg-white hover:border-indigo-300 hover:bg-slate-50 text-slate-800";
+            badgeCls += "bg-slate-100 text-slate-700 border-slate-300";
+          }
+        }
+
+        btn.className = optCls;
+        btn.innerHTML = `
+          <span class="${badgeCls}">${letters[i]}</span>
+          <span class="text-sm sm:text-base font-medium leading-snug">${opt}</span>
+        `;
+        btn.addEventListener("click", () => {
+          states[currentIndex].selected = i;
+          renderQuestion();
+          updatePalette();
+        });
+        optionsContainer.appendChild(btn);
+      });
+
+      // Practice Mode Explanation
+      if (mode === "practice" && st.selected !== null) {
+        const isCorrect = st.selected === qObj.answer;
+        practiceFeedback.classList.remove("hidden");
+        practiceFeedback.className = isCorrect
+          ? "mt-6 p-4 rounded-2xl border text-sm bg-emerald-50 border-emerald-300 text-emerald-900"
+          : "mt-6 p-4 rounded-2xl border text-sm bg-rose-50 border-rose-300 text-rose-900";
+        practiceFeedbackTitle.textContent = isCorrect
+          ? "Correct Answer!"
+          : `Incorrect! Correct option is ${letters[qObj.answer]}.`;
+        practiceFeedbackExp.textContent = qObj.explanation;
+      } else {
+        practiceFeedback.classList.add("hidden");
+      }
+
+      document.getElementById("prev-btn").disabled = currentIndex === 0;
+      document.getElementById("save-next-btn").textContent = currentIndex === QUESTIONS.length - 1 ? "Save & Stay" : "Save & Next →";
+    }
+
+    // Action Buttons
+    document.getElementById("prev-btn").addEventListener("click", () => {
+      if (currentIndex > 0) goToQuestion(currentIndex - 1);
+    });
+    document.getElementById("save-next-btn").addEventListener("click", () => {
+      if (currentIndex < QUESTIONS.length - 1) goToQuestion(currentIndex + 1);
+      else updatePalette();
+    });
+    document.getElementById("mark-next-btn").addEventListener("click", () => {
+      states[currentIndex].marked = true;
+      if (currentIndex < QUESTIONS.length - 1) goToQuestion(currentIndex + 1);
+      else { renderQuestion(); updatePalette(); }
+    });
+    document.getElementById("clear-btn").addEventListener("click", () => {
+      states[currentIndex].selected = null;
+      states[currentIndex].marked = false;
+      renderQuestion();
+      updatePalette();
+    });
+
+    // Mobile Drawer
+    function openMobilePalette() {
+      paletteSidebar.classList.remove("hidden");
+      paletteSidebar.classList.add("fixed", "inset-y-0", "right-0", "z-50", "w-80", "max-w-[90vw]", "rounded-none");
+      paletteBackdrop.classList.remove("hidden");
+    }
+    function closeMobilePalette() {
+      paletteBackdrop.classList.add("hidden");
+      paletteSidebar.classList.remove("fixed", "inset-y-0", "right-0", "z-50", "w-80", "max-w-[90vw]", "rounded-none");
+      if (window.innerWidth < 1024) paletteSidebar.classList.add("hidden");
+    }
+    document.getElementById("mobile-palette-btn").addEventListener("click", openMobilePalette);
+    document.getElementById("close-palette-btn").addEventListener("click", closeMobilePalette);
+    paletteBackdrop.addEventListener("click", closeMobilePalette);
+
+    // Submit Confirmation
+    const confirmModal = document.getElementById("confirm-modal");
+    function openConfirmModal() {
+      const answered = states.filter(s => s.selected !== null).length;
+      const marked = states.filter(s => s.marked).length;
+      document.getElementById("modal-answered").textContent = answered;
+      document.getElementById("modal-unanswered").textContent = QUESTIONS.length - answered;
+      document.getElementById("modal-marked").textContent = marked;
+      confirmModal.classList.remove("hidden");
+    }
+    document.getElementById("submit-test-btn").addEventListener("click", openConfirmModal);
+    document.getElementById("header-submit-btn").addEventListener("click", openConfirmModal);
+    document.getElementById("cancel-submit-btn").addEventListener("click", () => confirmModal.classList.add("hidden"));
+    document.getElementById("confirm-submit-btn").addEventListener("click", () => {
+      confirmModal.classList.add("hidden");
+      submitTest();
+    });
+
+    // Submit & Generate Report
+    function submitTest() {
+      if (isSubmitted) return;
+      isSubmitted = true;
+      clearInterval(timerInterval);
+      closeMobilePalette();
+
+      const elapsedSec = Math.min(90 * 60, Math.max(0, Math.floor((Date.now() - startTime) / 1000)));
+      let correct = 0, wrong = 0, unattempted = 0;
+
+      const typeStats = {
+        mcq: { label: "Standard MCQs", total: 0, correct: 0, color: "bg-indigo-600" },
+        matching: { label: "Matching Questions", total: 0, correct: 0, color: "bg-teal-600" },
+        statement: { label: "Statement-Based Qs", total: 0, correct: 0, color: "bg-violet-600" }
+      };
+      const topicStats = {};
+
+      QUESTIONS.forEach((q, idx) => {
+        typeStats[q.type].total++;
+        if (!topicStats[q.topic]) topicStats[q.topic] = { total: 0, correct: 0 };
+        topicStats[q.topic].total++;
+
+        const sel = states[idx].selected;
+        if (sel === null) unattempted++;
+        else if (sel === q.answer) {
+          correct++;
+          typeStats[q.type].correct++;
+          topicStats[q.topic].correct++;
+        } else {
+          wrong++;
+        }
+      });
+
+      const percent = Math.round((correct / QUESTIONS.length) * 100);
+      const passed = correct >= 50;
+
+      document.getElementById("result-student-name").textContent = studentName;
+      document.getElementById("result-roll-display").textContent = studentRoll ? `| Roll/Batch: ${studentRoll}` : "";
+      document.getElementById("res-score").textContent = correct;
+      document.getElementById("res-percent").textContent = `${percent}%`;
+      document.getElementById("res-correct").textContent = correct;
+      document.getElementById("res-wrong").textContent = wrong;
+      document.getElementById("res-unattempted").textContent = unattempted;
+      document.getElementById("res-time").textContent = formatTime(elapsedSec);
+
+      const badge = document.getElementById("result-status-badge");
+      badge.textContent = passed ? "PASS" : "FAIL";
+      badge.className = passed
+        ? "inline-block px-5 py-1.5 rounded-full text-sm font-extrabold uppercase tracking-wider bg-emerald-500 text-white shadow"
+        : "inline-block px-5 py-1.5 rounded-full text-sm font-extrabold uppercase tracking-wider bg-rose-500 text-white shadow";
+
+      // Type Breakdown Cards
+      const typeContainer = document.getElementById("type-breakdown");
+      typeContainer.innerHTML = "";
+      Object.values(typeStats).forEach(st => {
+        const pct = Math.round((st.correct / st.total) * 100);
+        const card = document.createElement("div");
+        card.className = "bg-white border border-slate-200 rounded-2xl p-4";
+        card.innerHTML = `
+          <div class="flex items-center justify-between text-xs font-bold text-slate-700 mb-2">
+            <span>${st.label}</span>
+            <span>${st.correct} / ${st.total} (${pct}%)</span>
+          </div>
+          <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+            <div class="h-full rounded-full ${st.color}" style="width: ${pct}%"></div>
+          </div>
+        `;
+        typeContainer.appendChild(card);
+      });
+
+      // Topic Breakdown Cards
+      const topicContainer = document.getElementById("topic-breakdown");
+      topicContainer.innerHTML = "";
+      Object.entries(topicStats).forEach(([topic, data]) => {
+        const pct = Math.round((data.correct / data.total) * 100);
+        const card = document.createElement("div");
+        card.className = "bg-white border border-slate-200 rounded-xl p-3";
+        card.innerHTML = `
+          <div class="flex items-center justify-between text-xs font-bold text-slate-700 mb-1.5">
+            <span class="truncate pr-2">${topic}</span>
+            <span class="${pct >= 50 ? 'text-emerald-600' : 'text-rose-600'}">${data.correct}/${data.total}</span>
+          </div>
+          <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden">
+            <div class="h-full rounded-full ${pct >= 50 ? 'bg-emerald-500' : 'bg-rose-500'}" style="width: ${pct}%"></div>
+          </div>
+        `;
+        topicContainer.appendChild(card);
+      });
+
+      examScreen.classList.add("hidden");
+      headerControls.classList.add("hidden");
+      resultScreen.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      renderReviewList("all");
+    }
+
+    // Answer Review Renderer
+    function renderReviewList(filter) {
+      const container = document.getElementById("review-list");
+      container.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+
+      QUESTIONS.forEach((q, idx) => {
+        const sel = states[idx].selected;
+        const isCorrect = sel === q.answer;
+        const isUnattempted = sel === null;
+
+        if (filter === "correct" && !isCorrect) return;
+        if (filter === "incorrect" && (isCorrect || isUnattempted)) return;
+        if (filter === "unattempted" && !isUnattempted) return;
+        if (filter === "matching" && q.type !== "matching") return;
+        if (filter === "statement" && q.type !== "statement") return;
+
+        const item = document.createElement("div");
+        item.className = "pt-5 first:pt-0";
+
+        let statusBadge = isUnattempted
+          ? `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700">Unattempted</span>`
+          : isCorrect
+            ? `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">Correct</span>`
+            : `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800">Incorrect</span>`;
+
+        const typeLabel = q.type === "mcq" ? "Standard MCQ" : q.type === "matching" ? "Matching" : "Statement-Based";
+        const typeColor = q.type === "mcq"
+          ? "bg-indigo-50 text-indigo-700 border-indigo-200"
+          : q.type === "matching"
+            ? "bg-teal-50 text-teal-700 border-teal-200"
+            : "bg-violet-50 text-violet-700 border-violet-200";
+
+        const userText = isUnattempted ? "Not Attempted" : `${letters[sel]}. ${q.options[sel]}`;
+        const correctText = `${letters[q.answer]}. ${q.options[q.answer]}`;
+        const specialBlock = renderSpecialBlock(q);
+
+        item.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-extrabold text-indigo-900 bg-indigo-50 border border-indigo-200 px-2.5 py-0.5 rounded-lg">Q.${q.id}</span>
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-lg border ${typeColor}">${typeLabel}</span>
+              <span class="text-[11px] font-medium text-slate-500">${q.topic}</span>
+            </div>
+            ${statusBadge}
+          </div>
+          <p class="text-sm sm:text-base font-semibold text-slate-900 mb-3">${q.question}</p>
+          ${specialBlock ? `<div class="mb-3">${specialBlock}</div>` : ""}
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm mb-2.5">
+            <div class="p-2.5 rounded-xl border ${isUnattempted ? 'bg-slate-50 border-slate-200 text-slate-600' : (isCorrect ? 'bg-emerald-50 border-emerald-200 text-emerald-900' : 'bg-rose-50 border-rose-200 text-rose-900')}">
+              <span class="font-bold">Your Answer:</span> ${userText}
+            </div>
+            <div class="p-2.5 rounded-xl border bg-emerald-50 border-emerald-200 text-emerald-900">
+              <span class="font-bold">Correct Answer:</span> ${correctText}
+            </div>
+          </div>
+          <p class="text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+            <strong class="text-slate-800">Explanation:</strong> ${q.explanation}
+          </p>
+        `;
+        container.appendChild(item);
+      });
+
+      if (!container.children.length) {
+        container.innerHTML = `<div class="text-center py-8 text-sm text-slate-500">No questions match this filter.</div>`;
+      }
+    }
+
+    // Review Filter Buttons
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => {
+          const f = b.dataset.filter;
+          b.className = f === "matching"
+            ? "filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-teal-50 border border-teal-300 text-teal-800 hover:bg-teal-100 cursor-pointer"
+            : f === "statement"
+              ? "filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-violet-50 border border-violet-300 text-violet-800 hover:bg-violet-100 cursor-pointer"
+              : "filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer";
+        });
+        btn.className = "filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-800 text-white cursor-pointer";
+        renderReviewList(btn.dataset.filter);
+      });
+    });
+
+    // Print & Restart
+    document.getElementById("print-btn").addEventListener("click", () => window.print());
+    document.getElementById("retake-btn").addEventListener("click", () => {
+      isSubmitted = false;
+      currentIndex = 0;
+      activeSectionFilter = "all";
+      states = QUESTIONS.map(() => ({ selected: null, marked: false, visited: false }));
+      document.querySelectorAll(".sec-tab").forEach((t, i) => {
+        t.className = i === 0
+          ? "sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-indigo-800 text-white cursor-pointer transition"
+          : "sec-tab px-2.5 py-1.5 rounded-xl text-[11px] font-bold bg-white border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer transition";
+      });
+      resultScreen.classList.add("hidden");
+      startScreen.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("footer-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
